@@ -5,9 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3139d1bc-6dcc-408a-88fe-0f1b7f9e0b61" name="Changes" comment="AI Integrated In to the project">
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ai_data training/Bible_Quran_AI_Training.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/ai_data training/Bible_Quran_AI_Training.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ml/topic_model.pkl" beforeDir="false" afterPath="$PROJECT_DIR$/ml/topic_model.pkl" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
