@@ -1,0 +1,91 @@
+GET http://127.0.0.1:8000/api/verses/quran/
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.3.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2026-04-24T002621.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/verses/quran/
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.3.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2026-04-24T002613.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/verses/quran/
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.3.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2026-04-24T002454.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/verses/quran/
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.3.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2026-04-24T002439.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/verses/bible/
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.3.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2026-04-24T002412.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/verses/quran/
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.3.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2026-04-24T002353.200.json
+
+###
+
+GET http://127.0.0.1:8000/verses/quran/
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.3.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2026-04-24T002330.404.html
+
+###
+
+GET http://127.0.0.1:8000/api/verses/bible/
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.3.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2026-04-24T002043.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/verses/
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.3.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2026-04-24T001929.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/verses/
+Content-Type: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.3.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-04-24T001705.200.json
+
+###
+
