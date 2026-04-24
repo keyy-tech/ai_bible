@@ -3,5 +3,8 @@
   <component name="Black">
     <option name="sdkName" value="uv (backend)" />
   </component>
-  <component name="ProjectRootManager" version="2" project-jdk-name="uv (backend)" project-jdk-type="Python SDK" />
+  <component name="ProjectRootManager" version="2" project-jdk-name="uv (ai_bible)" project-jdk-type="Python SDK" />
+  <component name="PyCharmDSProjectLayout">
+    <option name="id" value="JupyterRightHiddenStructureLayout" />
+  </component>
 </project>

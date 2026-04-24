@@ -8,5 +8,9 @@ dependencies = [
     "django-cors-headers>=4.9.0",
     "djangorestframework==3.17.1",
     "djangorestframework-stubs==3.16.9",
+    "ipykernel>=7.2.0",
+    "joblib>=1.5.3",
     "openai>=2.32.0",
+    "pandas>=3.0.2",
+    "scikit-learn>=1.8.0",
 ]

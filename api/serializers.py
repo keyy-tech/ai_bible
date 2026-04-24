@@ -1,5 +1,5 @@
 from rest_framework import serializers
-from .models import Verse,UserQuery
+from .models import Verse,QARecord
 
 
 class VerseModelSerializer(serializers.ModelSerializer):
@@ -14,3 +14,12 @@ class VerseModelSerializer(serializers.ModelSerializer):
         ]
 
 
+class QARecordModelSerializers(serializers.ModelSerializer):
+    class Meta:
+        model = QARecord
+        fields = [
+            "question",
+            "topic",
+            "answer",
+            "source"
+        ]

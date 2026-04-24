@@ -53,7 +53,7 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
-ROOT_URLCONF = 'backend.urls'
+ROOT_URLCONF = 'urls'
 
 CORS_ALLOW_ALL_ORIGINS = True
 
@@ -72,7 +72,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'backend.wsgi.application'
+WSGI_APPLICATION = 'wsgi.application'
 
 
 # Database
@@ -122,4 +122,4 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 
-OPENAI_API_KEY = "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"
+OPENAI_API_KEY = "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"

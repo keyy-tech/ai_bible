@@ -12,16 +12,23 @@ class Verse(models.Model):
     verse_number = models.IntegerField()
     text = models.TextField()
     source = models.CharField(max_length=25, choices=SOURCE_FIELDS)
+    topic = models.CharField(max_length=50,default="general")
 
     def __str__(self):
         return f"{self.book} {self.chapter}:{self.verse_number} ({self.source})"
 
 
-class UserQuery(models.Model):
-    user = models.ForeignKey(User, on_delete=models.CASCADE, null=True, blank=True)
+class QARecord(models.Model):
     question = models.TextField()
     answer = models.TextField()
-    created_at = models.DateTimeField(auto_now_add=True)
+    topic = models.CharField(max_length=100)
 
-    def __str__(self):
-        return f"{self.question[:50]} - {self.answer[:50]}"
+    source = models.CharField(
+        max_length=20,
+        choices=[("bible", "Bible"), ("quran", "Quran"), ("both", "Both")],
+        default="bible"
+    )
+
+    verses_used = models.JSONField(default=list)  # stores verse references
+
+    created_at = models.DateTimeField(auto_now_add=True)

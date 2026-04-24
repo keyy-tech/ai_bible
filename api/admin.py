@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import Verse,UserQuery
+from .models import Verse
 
 
 # Register your models here.
