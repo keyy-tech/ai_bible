@@ -122,4 +122,3 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 
-OPENAI_API_KEY = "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"
