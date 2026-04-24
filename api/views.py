@@ -4,7 +4,7 @@ from .models import Verse, QARecord
 from django.db.models import Q
 from rest_framework.views import APIView
 from rest_framework.response import Response
-from services.ai_model import predict_topic
+from services.ai_model import predict_all
 from rest_framework import status, request
 
 
@@ -43,28 +43,38 @@ class SearchVerseView(ListAPIView):
 
 
 
+
+
+
 class AskAIView(APIView):
 
     def post(self, request):
         question = request.data.get("question")
 
-        topic = predict_topic(question)
+        # validate input
+        if not question:
+            return Response(
+                {"error": "question is required"},
+                status=status.HTTP_400_BAD_REQUEST
+            )
 
-        # 🔥 DETECT SOURCE FROM QUESTION
-        q_lower = question.lower()
+        # 🔥 Predict topic + source from models
+        result = predict_all(question)
 
-        if "quran" in q_lower:
-            source = "quran"
-        elif "bible" in q_lower:
-            source = "bible"
-        else:
-            source = "both"
+        topic = result["topic"]
+        source = result["source"]
 
-        # 🔥 FILTER BASED ON SOURCE
+        # 🔥 Query database
         if source == "both":
             verses = Verse.objects.filter(topic=topic)
         else:
-            verses = Verse.objects.filter(topic=topic, source=source)
+            verses = Verse.objects.filter(
+                topic=topic,
+                source=source
+            )
+
+        # optional limit
+        verses = verses[:10]
 
         # build response
         data = [
@@ -73,17 +83,19 @@ class AskAIView(APIView):
                 "chapter": v.chapter,
                 "verse": v.verse_number,
                 "text": v.text,
-                "source": v.source
+                "source": v.source,
+                "topic": v.topic
             }
             for v in verses
         ]
 
         return Response({
             "question": question,
-            "topic": topic,
-            "source": source,
+            "predicted_topic": topic,
+            "predicted_source": source,
+            "total_results": len(data),
             "verses": data
-        })
+        }, status=status.HTTP_200_OK)
 
 class UserQueryAnswers(ListAPIView):
     serializer_class = QARecordModelSerializers
