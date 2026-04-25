@@ -6,8 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="3139d1bc-6dcc-408a-88fe-0f1b7f9e0b61" name="Changes" comment="AI Integrated In to the project">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ai_data training/Bible_Quran_AI_Training.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/ai_data training/Bible_Quran_AI_Training.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ml/topic_model.pkl" beforeDir="false" afterPath="$PROJECT_DIR$/ml/topic_model.pkl" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bible_quran_dataset.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/bible_quran_dataset.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,7 +19,7 @@
     <option name="myModuleName" value="backend" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="56" />
+    <option name="cachedIndexableFilesCount" value="57" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -77,7 +76,7 @@
     &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
     &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
     &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;2-way-model&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;C:/Users/emman/OneDrive/Documents/ai_bible&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
