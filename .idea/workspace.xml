@@ -6,11 +6,14 @@
   <component name="ChangeListManager">
     <list default="true" id="3139d1bc-6dcc-408a-88fe-0f1b7f9e0b61" name="Changes" comment="AI Integrated In to the project">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ai_data training/Bible_Quran_AI_Training.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/ai_data training/Bible_Quran_AI_Training.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ai_data training/dataset.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/serializers.py" beforeDir="false" afterPath="$PROJECT_DIR$/api/serializers.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/api/urls.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/api/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/api/views.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/settings.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/uv.lock" beforeDir="false" afterPath="$PROJECT_DIR$/uv.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ml/source_model.pkl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ml/topic_model.pkl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/ai_model.py" beforeDir="false" afterPath="$PROJECT_DIR$/services/ai_model.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,12 +41,12 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "keyy-tech"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;keyy-tech&quot;
   }
-}]]></component>
+}</component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/keyy-tech/ai_bible.git&quot;,
@@ -75,6 +78,8 @@
     "HTTP Request.backend | Get From the bible.executor": "Run",
     "HTTP Request.backend | Quran verses.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Notification.DisplayName-DoNotAsk-DatabaseConfigFileWatcher.found": "New/updated database configurations found",
+    "Notification.DoNotAsk-DatabaseConfigFileWatcher.found": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -86,10 +91,10 @@
     "ai.playground.ignore.import.keys.banner.in.settings": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "improvement-model",
     "ignore.virus.scanning.warn.message": "true",
     "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "C:/Users/emman/OneDrive/Documents/ai_bible",
+    "last_opened_file_path": "C:/Users/emman/OneDrive/Documents/ai_bible/ml/models",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -107,10 +112,12 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\emman\OneDrive\Documents\ai_bible\ml\models" />
       <recent name="C:\Users\emman\OneDrive\Documents\AI Powered Bible and Quran App\backend" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\emman\OneDrive\Documents\ai_bible\ml" />
+      <recent name="C:\Users\emman\OneDrive\Documents\ai_bible\ai_data training" />
       <recent name="C:\Users\emman\OneDrive\Documents\AI Powered Bible and Quran App\backend\data" />
     </key>
   </component>
@@ -180,6 +187,8 @@
       <workItem from="1777025814348" duration="3445000" />
       <workItem from="1777042522298" duration="5670000" />
       <workItem from="1777126701820" duration="1430000" />
+      <workItem from="1777141374911" duration="1708000" />
+      <workItem from="1777191618132" duration="6497000" />
     </task>
     <task id="LOCAL-00001" summary="Section Working">
       <option name="closed" value="true" />

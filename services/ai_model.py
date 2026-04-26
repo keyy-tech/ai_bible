@@ -4,8 +4,8 @@ import os
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # Model paths
-TOPIC_MODEL_PATH = os.path.join(BASE_DIR, "ml/topic_model.pkl")
-SOURCE_MODEL_PATH = os.path.join(BASE_DIR, "ml/source_model.pkl")
+TOPIC_MODEL_PATH = os.path.join(BASE_DIR, "ml/models/topic_model.pkl")
+SOURCE_MODEL_PATH = os.path.join(BASE_DIR, "ml/models/source_model.pkl")
 
 # Load models
 topic_model = joblib.load(TOPIC_MODEL_PATH)

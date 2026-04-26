@@ -23,3 +23,6 @@ class QARecordModelSerializers(serializers.ModelSerializer):
             "answer",
             "source"
         ]
+
+class QuestionSerializer(serializers.Serializer):
+    question = serializers.CharField()
